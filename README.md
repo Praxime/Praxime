@@ -2,26 +2,6 @@
 
 ---
 
-<h2 align="center">👀 Favorite coding languages</h2>
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&size=48&duration=2500&color=F74C00&background=FF8B1400&center=true&vCenter=true&width=435&lines=1.+Node.js;2.+Java;3.+Next.js" alt="Favorites" /></a></p>
-
----
-
-<h2 align="center">🤔 What am I insterested in?</h2>
-<p align="center">
-Gaming, Coding, Learning, Teaching, Sleeping
-</p>
-
----
-
-<h2 align="center">🤗 Would love to...</h2>
-
-- Learning anything possible, such as languages ​​of different countries, more progeramming langugaes and more...
-- Teaching people anything I know, I'd be happy if someone ask me a question related to coding & tech.
-- Starting new _fun_ projects and collaborate with people I know they won't discontinue a project they believe in.
-
----
-
 <h2 align="center">🔥 Github Contributions</h2>
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=praxime&theme=tokyonight&hide_border=true"/>
