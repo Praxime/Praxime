@@ -1,7 +1,5 @@
 # Hey! I’m @`Praxime` ```He / Him``` :wave: </h1>
 
----
-
 <h2 align="center">🔥 Github Contributions</h2>
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=praxime&theme=tokyonight&hide_border=true"/>
